@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: labbank-pg
+    environment:
+      POSTGRES_USER: ${PG_USER}
+      POSTGRES_PASSWORD: ${PG_PASSWORD}
+      POSTGRES_DB: labbank
+    ports:
+      - "5434:5432"              # 5433 đã có postgres-1 dùng
+    volumes:
+      - labbank_pgdata:/var/lib/postgresql/data
+      - ./asis_dwh/sql:/sql:ro   # để chạy file SQL từ bên trong container
+volumes:
+  labbank_pgdata:

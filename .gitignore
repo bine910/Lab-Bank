@@ -1,0 +1,22 @@
+# Tài liệu gốc : KHÔNG commit
+reference/*
+!reference/README.md
+
+# Secrets & môi trường
+.env
+.venv/
+__pycache__/
+
+# Dữ liệu sinh ra / file lớn
+data/
+*.csv
+*.parquet
+*.xlsx
+*.docx
+*.pdf
+*.pptx
+
+# Editor / tool
+.vscode/
+.idea/
+.specstory/
